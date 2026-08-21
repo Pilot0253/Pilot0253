@@ -27,3 +27,9 @@ In essence, Nebania technically has been in the back of my mind since 2023. It h
 
 >[!NOTE]
 >I'm consistently looking for new members interested in Nebania. Don't shy away, we accept everyone.
+
+# 🖼️ Nebania's Theme.
+If you visit the Nebania HQ website at https://nebania.site/ you will immediately notice our aesthetic.
+
+The landing page leans for a **Frutiger Aero** aesthetic throughout the page. Not only that, but Nebania HQ features 6 Easter eggs across the website.
+A free hint for the hardest one: We like being typed out.
